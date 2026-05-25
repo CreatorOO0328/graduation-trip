@@ -1,0 +1,1248 @@
+
+/*課題
+TODO　I 紹介内容を増やす（特に食事）
+TODO II 
+*/
+*{
+  outline:2px solid red;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+padding:20px;
+background:rgb(207, 204, 191);
+margin-left:200px;
+}
+/*nav-1*/
+.nav--want{
+background:rgba(177, 170, 164, 0.815);
+border-radius:20px;
+width:350px;
+position:fixed;
+top:0;
+right:0;
+text-align:center;
+}
+
+.nav__logo{
+color:white;
+margin:20px;
+font-weight:1000;
+font-size:30px;
+background:rgb(226, 203, 203);
+box-shadow:5px 5px 5px;
+border-radius:20px;
+}
+
+.logo a{
+color:white;
+}
+
+.nav__title{
+font-size:20px;
+font-weight:700;
+}
+
+.nav__list{
+margin:20px;
+list-style:none;
+display:flex;
+}
+
+nav li a {
+
+color:white;
+margin:20px;
+border-left:5px solid white;
+padding-left:5px;
+}
+/*nav-2*/
+.nav-2{
+position:fixed;
+left:0;
+top:0;
+background:rgba(177, 170, 164, 0.815);
+width:170px;
+height:100%;
+}
+
+.place{
+color:white;
+text-align:center;
+}
+/*!-----------------👆nav-------👇main------------------*/
+.Hokkaido{
+color:white;
+font-size:50px;
+background:wheat;
+width:300px;
+border-radius:20px;
+text-align:center;
+}
+
+.Hokkaido h4{
+background:wheat;
+}
+/*?-----------------👆theme-------👇札幌------------------*/
+.location-sapporo{
+display:flex;
+}
+
+.title-sapporo{
+font-weight:800;
+font-size:70px;
+text-align:left;
+text-shadow:2px 2px 2px;
+}
+
+.photo-sapporo{
+margin-left:100px;
+}/*札幌の位置の写真の参考文献：北海道と札幌市の地図イラスト素材|イラスト無料・かわいいテンプレート*/
+
+.ul-menu{
+list-style:none;
+display:flex;
+}
+
+.li-menu{
+margin-top:20px;
+background:rgba(218, 186, 161, 0.815);
+margin-right:100px;
+width:70%;
+height:100px;
+border-radius:30px;
+text-align:center;
+font-weight:bold;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:5px;
+box-shadow:5px 5px 5px;
+}
+
+.a-menu{
+color:white;
+font-size:40px;
+}
+
+h3{
+color:white;
+}
+
+.sub-title{
+font-weight:800;
+font-size:50px;
+text-align:left;
+text-shadow:1px 1px 1px;
+border-left:15px solid black;
+padding-left:15px;
+}
+/*!------------👇観光---------------*/
+.sightseeing-sapporo-1-ul{
+list-style:none;
+}
+
+.sightseeing-sapporo-1-ul li{
+font-size:30px;
+}
+
+.tokeidai{
+display:flex;
+align-items:flex-start;
+}
+
+.tokeidai p{
+width:60%;
+margin-top:0px;
+margin-right:50px;
+}
+
+.tokeidai img{
+width:50%;
+}
+
+.sightseeing-sapporo-2-ul{
+list-style:none;
+}
+
+.sightseeing-sapporo-2-ul li{
+font-size:30px;
+}
+
+.zoo{
+display:flex;
+align-items:flex-start;
+}
+
+.zoo p{
+width:60%;
+margin-top:0px;
+margin-left:50px;
+}
+
+.zoo img{
+width:50%;
+}
+
+.sightseeing-sapporo-3-ul{
+list-style:none;
+}
+
+.sightseeing-sapporo-3-ul li{
+font-size:30px;
+}
+
+.deck{
+display:flex;
+align-items:flex-start;
+}
+
+.deck p{
+width:60%;
+margin-top:0px;
+margin-right:50px;
+}
+
+.deck img{
+width:50%;
+}
+/*?------------👇食事---------------*/
+.meal-sapporo-1-ul{
+list-style:none;
+}
+
+.meal-sapporo-1-ul li{
+font-size:30px;
+}
+
+.ramen{
+display:flex;
+align-items:flex-start;
+}
+
+.ramen p{
+width:60%;
+margin-top:0px;
+margin-right:50px;
+}
+
+.ramen img{
+width:50%;
+}
+
+.reference{/*本当は写真の真下におきたいけど、今の俺じゃ無理*/
+font-size:20px;
+}
+
+.meal-sapporo-2-ul{
+list-style:none;
+}
+
+.meal-sapporo-2-ul li{
+font-size:30px;
+}
+
+.jingisukan{
+display:flex;
+align-items:flex-start;
+}
+
+.jingisukan p{
+width:60%;
+margin-top:0px;
+margin-left:50px;
+}
+
+.jingisukan img{
+width:50%;
+}
+
+.meal-sapporo-3-ul{
+list-style:none;
+}
+
+.meal-sapporo-3-ul li{
+font-size:30px;
+}
+
+.soup{
+display:flex;
+align-items:flex-start;
+}
+
+.soup p{
+width:60%;
+margin-top:0px;
+margin-right:50px;
+}
+
+.soup img{
+width:40%;
+}/*写真元➡*/
+/*!----------👇娯楽--------------*/
+.entertainment-sapporo-1-ul{
+list-style:none;
+}
+
+.entertainment-sapporo-1-ul li{
+font-size:30px;
+}
+
+.yado{
+display:flex;
+align-items:flex-start;
+}
+
+.yado p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.yado img{
+width:40%
+}
+
+.entertainment-sapporo-2-ul{
+list-style:none;
+}
+
+.entertainment-sapporo-2-ul li{
+font-size:30px;
+}
+
+.beer{
+display:flex;
+align-items:flex-start;
+}
+
+.beer p{
+width:60%;
+margin-top:0;
+margin-left:50px;
+}
+
+.beer img{
+width:40%;
+}
+
+.entertainment-sapporo-3-ul{
+list-style:none;
+}
+
+.entertainment-sapporo-3-ul li{
+font-size:30px;
+}
+
+.shiroi-koibito{
+display:flex;
+align-items:flex-start;
+}
+
+.shiroi-koibito p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.shiroi-koibito img{
+width:40%;
+}
+/*?-----------------👆札幌-------👇小樽------------------*/
+.location-otaru{
+display:flex;
+margin-top:300px;
+}
+
+.title-otaru{
+font-weight:800;
+font-size:70px;
+text-align:left;
+text-shadow:2px 2px 2px;
+}
+
+.photo-otaru{
+margin-left:100px;
+}/*札幌の位置の写真の参考文献：北海道と札幌市の地図イラスト素材|イラスト無料・かわいいテンプレート*/
+
+.ul-menu-otaru{
+list-style:none;
+display:flex;
+}
+
+.li-menu-otaru{
+margin-top:20px;
+background:rgba(218, 186, 161, 0.815);
+margin-right:100px;
+width:70%;
+height:100px;
+border-radius:30px;
+text-align:center;
+font-weight:bold;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:5px;
+box-shadow:5px 5px 5px;
+}
+
+.a-menu-otaru{
+color:white;
+font-size:40px;
+}
+
+h3{
+color:white;
+}
+
+.sub-title{/*👈ワンチャン要らない*/
+font-weight:800;
+font-size:50px;
+text-align:left;
+text-shadow:1px 1px 1px;
+border-left:15px solid black;
+padding-left:15px;
+}
+/*!------------👇観光---------------*/
+.sightseeing-otaru-1-ul{
+list-style:none;
+}
+
+.sightseeing-otaru-1-ul li{
+font-size:30px;
+}
+
+.canal{
+display:flex;
+align-items:flex-start;
+}
+
+.canal p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.canal img{
+width:40%
+}
+
+.sightseeing-otaru-2-ul{
+list-style:none;
+}
+
+.sightseeing-otaru-2-ul li{
+font-size:30px;
+}
+
+.retro{
+display:flex;
+align-items:flex-start;
+}
+
+.retro p{
+width:60%;
+margin-top:0;
+margin-left:50px;
+}
+
+.retro img{
+width:40%
+}
+
+.sightseeing-otaru-3-ul{
+list-style:none;
+}
+
+.sightseeing-otaru-3-ul li{
+font-size:30px;
+}
+
+.ropeway{
+display:flex;
+align-items:flex-start;
+}
+
+.ropeway p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.ropeway img{
+width:40%
+}
+/*?------------👇食事---------------*/
+.meal-otaru-1-ul{
+list-style:none;
+}
+
+.meal-otaru-1-ul li{
+font-size:30px;
+}
+
+.sushi{
+display:flex;
+align-items:flex-start;
+}
+
+.sushi p{
+width:60%;
+margin-top:0px;
+margin-right:50px;
+}
+
+.sushi img{
+width:50%;
+}
+
+.meal-otaru-2-ul{
+list-style:none;
+}
+
+.meal-otaru-2-ul li{
+font-size:30px;
+}
+
+.sannkaku{
+display:flex;
+align-items:flex-start;
+}
+
+.sannkaku p{
+width:60%;
+margin-top:0px;
+margin-left:50px;
+}
+
+.sannkaku img{
+width:50%;
+}
+
+.meal-otaru-3-ul{
+list-style:none;
+}
+
+.meal-otaru-3-ul li{
+font-size:30px;
+}
+
+.rutao{
+display:flex;
+align-items:flex-start;
+}
+
+.rutao p{
+width:60%;
+margin-top:0px;
+margin-right:50px;
+}
+
+.rutao img{
+width:50%;
+}
+/*!------------👇娯楽---------------*/
+.entertainment-otaru-1-ul{
+list-style:none;
+}
+
+.entertainment-otaru-1-ul li{
+font-size:30px;
+}
+
+.music-box{
+display:flex;
+align-items:flex-start;
+}
+
+.music-box p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.music-box img{
+width:40%
+}
+
+.entertainment-otaru-2-ul{
+list-style:none;
+}
+
+.entertainment-otaru-2-ul li{
+font-size:30px;
+}
+
+.glass{
+display:flex;
+align-items:flex-start;
+}
+
+.glass p{
+width:60%;
+margin-top:0;
+margin-left:50px;
+}
+
+.glass img{
+width:40%
+}
+
+.entertainment-otaru-3-ul{
+list-style:none;
+}
+
+.entertainment-otaru-3-ul li{
+font-size:30px;
+}
+
+.art{
+display:flex;
+align-items:flex-start;
+}
+
+.art p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.art img{
+width:40%
+}
+/*!-----------------👆小樽-------👇函館------------------*/
+.location-hakodate{
+display:flex;
+margin-top:300px;
+}
+
+.title-hakodate{
+font-weight:800;
+font-size:70px;
+text-align:left;
+text-shadow:2px 2px 2px;
+}
+
+.photo-hakodate{
+margin-left:100px;
+}/*札幌の位置の写真の参考文献：北海道と札幌市の地図イラスト素材|イラスト無料・かわいいテンプレート*/
+
+.ul-menu-hakodate{
+list-style:none;
+display:flex;
+}
+
+.li-menu-hakodate{
+margin-top:20px;
+background:rgba(218, 186, 161, 0.815);
+margin-right:100px;
+width:70%;
+height:100px;
+border-radius:30px;
+text-align:center;
+font-weight:bold;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:5px;
+box-shadow:5px 5px 5px;
+}
+
+.a-menu-hakodate{
+color:white;
+font-size:40px;
+}
+
+h3{
+color:white;
+}
+
+.sub-title{/*👈ワンチャン要らない*/
+font-weight:800;
+font-size:50px;
+text-align:left;
+text-shadow:1px 1px 1px;
+border-left:15px solid black;
+padding-left:15px;
+}
+/*?------------👇観光---------------*/
+.sightseeing-hakodate-1-ul{
+list-style:none;
+}
+
+.sightseeing-hakodate-1-ul li{
+font-size:30px;
+}
+
+.mountain{
+display:flex;
+align-items:flex-start;
+}
+
+.mountain p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.mountain img{
+width:40%
+}
+
+.sightseeing-hakodate-2-ul{
+list-style:none;
+}
+
+.sightseeing-hakodate-2-ul li{
+font-size:30px;
+}
+
+.goryokaku{
+display:flex;
+align-items:flex-start;
+}
+
+.goryokaku p{
+width:60%;
+margin-top:0;
+margin-left:50px;
+}
+
+.goryokaku img{
+width:40%
+}
+
+.sightseeing-hakodate-3-ul{
+list-style:none;
+}
+
+.sightseeing-hakodate-3-ul li{
+font-size:30px;
+}
+
+.brick{
+display:flex;
+align-items:flex-start;
+}
+
+.brick p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.brick img{
+width:40%
+}
+
+.meal-hakodate-1-ul{
+list-style:none;
+}
+
+.meal-hakodate-1-ul li{
+font-size:30px;
+}
+
+.ziyouken{
+display:flex;
+align-items:flex-start;
+}
+
+.ziyouken p{
+width:60%;
+margin-top:0px;
+margin-right:50px;
+}
+
+.ziyouken img{
+width:50%;
+}
+
+.meal-hakodate-2-ul{
+list-style:none;
+}
+
+.meal-hakodate-2-ul li{
+font-size:30px;
+}
+
+.uni{
+display:flex;
+align-items:flex-start;
+}
+
+.uni p{
+width:60%;
+margin-top:0px;
+margin-left:50px;
+}
+
+.uni img{
+width:50%;
+}
+
+.meal-hakodate-3-ul{
+list-style:none;
+}
+
+.meal-hakodate-3-ul li{
+font-size:30px;
+}
+
+.hamburger{
+display:flex;
+align-items:flex-start;
+}
+
+.hamburger p{
+width:60%;
+margin-top:0px;
+margin-right:50px;
+}
+
+.hamburger img{
+width:50%;
+}
+
+.entertainment-hakodate-1-ul{
+list-style:none;
+}
+
+.entertainment-hakodate-1-ul li{
+font-size:30px;
+}
+
+.onnsen{
+display:flex;
+align-items:flex-start;
+}
+
+.onnsen p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.onnsen img{
+width:40%
+}
+
+.entertainment-hakodate-2-ul{
+list-style:none;
+}
+
+.entertainment-hakodate-2-ul li{
+font-size:30px;
+}
+
+.asaichi{
+display:flex;
+align-items:flex-start;
+}
+
+.asaichi p{
+width:60%;
+margin-top:0;
+margin-left:50px;
+}
+
+.asaichi img{
+width:40%;
+}
+
+.entertainment-sapporo-3-ul{
+list-style:none;
+}
+
+.entertainment-sapporo-3-ul li{
+font-size:30px;
+}
+
+.shiroi-koibito{
+display:flex;
+align-items:flex-start;
+}
+
+.shiroi-koibito p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.shiroi-koibito img{
+width:40%;
+}
+
+.entertainment-hakodate-3-ul{
+list-style:none;
+}
+
+.entertainment-hakodate-3-ul li{
+font-size:30px;
+}
+
+.yawatazaka{
+display:flex;
+align-items:flex-start;
+}
+
+.yawatazaka p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.yawatazaka img{
+width:40%;
+}
+
+.location-hurano{
+display:flex;
+margin-top:300px;
+}
+
+.title-hurano{
+font-weight:800;
+font-size:70px;
+text-align:left;
+text-shadow:2px 2px 2px;
+}
+
+.photo-hurano{
+margin-left:100px;
+}/*札幌の位置の写真の参考文献：北海道と札幌市の地図イラスト素材|イラスト無料・かわいいテンプレート*/
+
+.ul-menu-hurano{
+list-style:none;
+display:flex;
+}
+
+.li-menu-hurano{
+margin-top:20px;
+background:rgba(218, 186, 161, 0.815);
+margin-right:100px;
+width:70%;
+height:100px;
+border-radius:30px;
+text-align:center;
+font-weight:bold;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:5px;
+box-shadow:5px 5px 5px;
+}
+
+.a-menu-hurano{
+color:white;
+font-size:40px;
+}
+
+h3{
+color:white;
+}
+
+.sub-title{/*👈ワンチャン要らない*/
+font-weight:800;
+font-size:50px;
+text-align:left;
+text-shadow:1px 1px 1px;
+border-left:15px solid black;
+padding-left:15px;
+}
+/*!------------👇観光---------------*/
+.sightseeing-hurano-1-ul{
+list-style:none;
+}
+
+.sightseeing-hurano-1-ul li{
+font-size:30px;
+}
+
+.farm{
+display:flex;
+align-items:flex-start;
+}
+
+.farm p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.farm img{
+width:40%
+}
+
+.sightseeing-hurano-2-ul{
+list-style:none;
+}
+
+.sightseeing-hurano-2-ul li{
+font-size:30px;
+}
+
+.rake{
+display:flex;
+align-items:flex-start;
+}
+
+.rake p{
+width:60%;
+margin-top:0;
+margin-left:50px;
+}
+
+.rake img{
+width:40%
+}
+
+
+.sightseeing-hurano-3-ul{
+list-style:none;
+}
+
+.sightseeing-hurano-3-ul li{
+font-size:30px;
+}
+
+.terrace{
+display:flex;
+align-items:flex-start;
+}
+
+.terrace p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.terrace img{
+width:40%
+}
+/*?------------👇食事---------------*/
+.meal-hurano-1-ul{
+list-style:none;
+}
+
+.meal-hurano-1-ul li{
+font-size:30px;
+}
+
+.omu-curry{
+display:flex;
+align-items:flex-start;
+}
+
+.omu-curry p{
+width:60%;
+margin-top:0px;
+margin-right:50px;
+}
+
+.omu-curry img{
+width:50%;
+}
+
+.meal-hurano-2-ul{
+list-style:none;
+}
+
+.meal-hurano-2-ul li{
+font-size:30px;
+}
+
+.melon{
+display:flex;
+align-items:flex-start;
+}
+
+.melon p{
+width:60%;
+margin-top:0px;
+margin-left:50px;
+}
+
+.melon img{
+width:50%;
+}
+
+.meal-hurano-3-ul{
+list-style:none;
+}
+
+.meal-hurano-3-ul li{
+font-size:30px;
+}
+
+.wine{
+display:flex;
+align-items:flex-start;
+}
+
+.wine p{
+width:60%;
+margin-top:0px;
+margin-right:50px;
+}
+
+.wine img{
+width:50%;
+}
+
+.entertainment-hurano-1-ul{
+list-style:none;
+}
+
+.entertainment-hurano-1-ul li{
+font-size:30px;
+}
+
+.hurano-ski{
+display:flex;
+align-items:flex-start;
+}
+
+.hurano-ski p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.hurano-ski img{
+width:40%
+}
+
+
+.entertainment-hurano-2-ul{
+list-style:none;
+}
+
+.entertainment-hurano-2-ul li{
+font-size:30px;
+}
+
+.garden{
+display:flex;
+align-items:flex-start;
+}
+
+.garden p{
+width:60%;
+margin-top:0;
+margin-left:50px;
+}
+
+.garden img{
+width:40%
+}
+
+.entertainment-hurano-3-ul{
+list-style:none;
+}
+
+.entertainment-hurano-3-ul li{
+font-size:30px;
+}
+
+.art-park{
+display:flex;
+align-items:flex-start;
+}
+
+.art-park p{
+width:60%;
+margin-top:0;
+margin-right:50px;
+}
+
+.art-park img{
+width:40%
+}
+
+@media screen and (max-width:768px){
+body{
+padding:0;
+margin-left:0;
+margin-right:0;
+}
+
+main{
+margin-top:200px;
+}
+
+.nav-2{
+display:flex;
+position:fixed;
+top:auto;
+width:auto;
+height:auto;
+left:0;
+bottom:0;
+right:0;
+}
+
+.location-sapporo{
+display:flex;
+flex-direction:column;
+}
+
+.nav--want{
+width:70%;
+left:0;
+border-radius:0px;
+}
+
+.nav__logo{
+border-radius:0px;
+}
+
+.ul-menu{
+list-style:none;
+display:flex;
+}
+
+.li-menu{
+margin-top:20px;
+background:rgba(218, 186, 161, 0.815);
+margin-right:20px;/*👈変更*/
+width:70%;
+height:100px;
+border-radius:30px;
+text-align:center;
+font-weight:bold;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:5px;
+box-shadow:5px 5px 5px;
+}
+
+.photo-sapporo{
+margin-left:auto;
+}
+
+.ul-menu{
+list-style:none;
+display:flex;
+flex-direction:column;
+}
+/*!------------👇観光---------------*/
+.tokeidai{
+display:flex;
+flex-direction:column;
+}
+
+.tokeidai p{
+width:60%;
+margin-top:0px;
+margin-right:50px;
+}
+
+.tokeidai img{
+width:100%
+}
+}

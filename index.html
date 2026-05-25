@@ -1,0 +1,628 @@
+<!--TODO✅ナビ名称同一化----------------------👇レイアウト下書き------------------------------------------------------------------------------->        
+
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>卒業旅行いくならどこいく？！楽しそうな三つの場所に絞って紹介！</title>
+    </head>
+
+    <body>
+        <!--nav-1-->
+        <nav class="nav--want">
+            <p class="nav__logo">
+                <a href=index.html>ページトップ</a>
+            </p>
+
+            <p class="nav__title">行きたいところ候補</p>
+
+            <ul class="nav__list">
+                <li>
+                    <a  href="#">北海道</a>
+                </li>
+                <li>
+                    <a  href="#">大阪</a>
+                </li>
+                <li>
+                    <a  href="#">韓国</a>
+                </li>
+            </ul>
+
+        </nav>
+        <!--nav-2-->
+        <nav class="nav-2">
+            <p class="place">場所から調べる</p>
+            <P><a href="#sapporo">札幌</a></p>
+            <p><a href="#otaru">小樽</a></p>
+            <p><a href="#hakodate">函館</a></p>
+            <p><a href="#hurano">富良野</a></p>
+        </nav>
+<!--!---------------👆nav-------👇main------------------------------------------------------------->
+        <main>
+        <theme class="Hokkaido">
+            <h1>北海道</h1>
+        </theme>
+<!--?---------------👆theme-----👇札幌-------------------------------------------------------------->       
+        <div class="location-sapporo">
+            <h4 class="title-sapporo" id="sapporo">札幌</h4>
+            <img class="photo-sapporo" src="https://i.imgur.com/wnBcOH2.png">
+        </div>
+        <h4>日本で4番目の人口を擁する札幌は、ビルや住宅が建ち並ぶ「都市」として
+            の機能と、郊外に広がる「自然」という二つの要素を併せ持っています。
+        </h4>
+
+        <ul class="ul-menu">
+            <li class="li-menu"><a class="a-menu" href=#sightseeing-sapporo>観光</a></li>
+            <li class="li-menu"><a class="a-menu" href=#meal-sapporo>食事</a></li>
+            <li class="li-menu"><a class="a-menu" href=#entertainment-sapporo>娯楽</a></li>
+        </ul>
+
+        <h2 class="sub-title" id="sightseeing-sapporo">観光</h2>
+            <ul class="sightseeing-sapporo-1-ul">
+                <li>
+                    <h3>札幌市時計台</h3>
+                    <div class="tokeidai">
+                        <p>札幌のど真ん中にある小さめのレトロ建築。
+                            正直「思ったより小さいな」ってなるけど、それも含めて味ある場所。
+
+                            もともとは農学校の建物で、140年以上前のやつがそのまま残ってる。
+                            観光スポットというより「札幌の歴史の顔」みたいなポジション。
+
+                            毎正時に鐘が鳴って、街中なのにちょっと静かになるのがいい感じ。
+                        </p>
+                        <img src=https://i.imgur.com/F2LwV3m.png>
+                    </div>
+                </li>
+            </ul>
+                
+            <ul class="sightseeing-sapporo-2-ul">
+                <li>
+                    <h3>円山動物園</h3>
+                    <div class="zoo">
+                        <img src=https://i.imgur.com/FgxL4CS.png>
+                        <p>札幌市中心部の円山公園の一角にある、北海道でも歴史のある動物園。
+                        ホッキョクグマやアムールトラなど寒冷地の動物を中心に、約100種類以上が飼育されている。
+
+                        近年は動物福祉の観点から展示方法の改善が進み、動物の自然な行動を引き出す「行動展示」にも力を入れているのが特徴。
+                        特にホッキョクグマ館は水中での様子が見える構造で、来園者からの評価も高い。
+
+                        市街地からアクセスしやすい一方で、円山公園や自然林に近く、自然と一体になった雰囲気も感じられる。
+                        </p>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="sightseeing-sapporo-3-ul">
+                <li>
+                    <h3>さっぽろ羊ヶ丘展望台</h3>
+                    <div class="deck">
+                        <p>札幌市郊外にある丘陵地の展望スポットで、「少年よ、大志を抱け」のクラーク博士像が有名な観光地。
+                            札幌市街や石狩平野を一望できるロケーションが特徴で、季節によって景色の印象が大きく変わる。
+
+                            冬は一面の雪景色、夏は牧草地のような広がりがあり、北海道らしい開放感を感じられる場所として知られている。
+                            敷地内には羊が放牧されているエリアや資料館などもあり、観光と自然体験の両方ができる施設になっている。
+                        </p>
+                        <img src=https://i.imgur.com/a4rmESD.png>
+                    </div>
+                </li>
+            </ul>
+                
+        <h2 class="sub-title" id="meal-sapporo">食事</h2>
+            <ul class="meal-sapporo-1-ul">
+                <li>
+                    <h3>札幌ラーメン:麺匠 残心</h3>
+                    <div class="ramen">
+                        <p>札幌ラーメンとは、北海道札幌市発祥のご当地ラーメンで、日本三大ラーメンの一つです。豚骨や鶏ガラの濃厚な
+                            スープと、コシのある黄色い「中太縮れ麺」が特徴。炒めた野菜をスープと合わせる独特の調理法で、熱々のまま
+                            最後まで味わえます。
+                        </p>
+                        <img src=https://i.imgur.com/ThFGPPV.png>
+                    </div>
+                    <a class=reference href="https://sasaru.media/article/gourmet/20210503_001/">写真元</a>
+                </li>
+            </ul>
+
+            <ul class="meal-sapporo-2-ul">
+                <li>
+                    <h3>ジンギスカン:成吉思汗だるま</h3>
+                    <div class="jingisukan">
+                        <img src=https://i.imgur.com/jozT7cb.png>
+                        <p>札幌ジンギスカンランキング第1位は「成吉思汗だるま」です。ジンギスカンといえば「だるま」と言われるほど
+                            知名度の高い名店で、昭和29年の創業以来、約70年にわたり旅行客と地元の人々に親しまれています。
+                        </p>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="meal-sapporo-3-ul">
+                <li>
+                    <h3>スープカレー:スープカレーGARAKU</h3>
+                    <div class="soup">
+                        <p>札幌発祥のご当地グルメであるスープカレーは、スパイスの効いたさらっとしたスープと、大きめにカットされた具材
+                            が特徴です。チキンや野菜が丸ごと入ったボリュームのある一皿で、具材の旨みがスープに溶け込み、奥深い味わいが
+                            楽しめます。辛さやトッピングを自分好みに選べるお店も多く、最後まで飽きずに味わえるのも魅力です。
+                        </p>
+                        <img src=https://i.imgur.com/P1bEybh.png>
+                    </div>
+                </li>
+            </ul>
+
+            <h2 class="sub-title" id="entertainment-sapporo">娯楽</h2>
+            <ul class="entertainment-sapporo-1-ul">
+                <li>
+                    <h3>ぬくもりの宿 ふる川</h3>
+                    <div class="yado">
+                        <p>札幌近郊の定山渓温泉にある「ぬくもりの湯 ふる川」は、自然に囲まれた落ち着いた雰囲気の中で温泉を楽しめる宿です。
+                            木のぬくもりを感じられる館内や露天風呂が特徴で、静かでゆったりとした時間を過ごせると評判です。実際に訪れた人
+                            からは「接客が丁寧で居心地がいい」「温泉の雰囲気に癒される」といった声も多く、日々の疲れを癒しながらリラックス
+                            できる体験ができるのが魅力です。
+                        </p>
+                        <img src=https://i.imgur.com/clZzn60.png>
+                    </div>
+                    <a class=reference href="https://sasaru.media/article/gourmet/20210503_001/">写真元</a>
+                </li>
+            </ul>
+
+            <ul class="entertainment-sapporo-2-ul">
+                <li>
+                    <h3>サッポロビール博物館</h3>
+                    <div class="beer">
+                        <img src=https://i.imgur.com/1wH48AT.png>
+                        <p>札幌を代表するビールメーカーの歴史や製造工程を学べる、日本で唯一のビール専門博物館。
+                            赤レンガ造りのレトロな建物も魅力で、見学するだけでも雰囲気を楽しめる。
+
+                            館内ではビールの歴史や文化について知ることができ、見学後にはできたてのビールを味わえる試飲コーナーも人気。
+                            隣接するビール園ではジンギスカンと一緒に楽しめるのもポイントで、観光とグルメの両方を満喫できるスポット。
+                        </p>
+                    </div>
+                </li>
+            </ul>
+            
+            <ul class="entertainment-sapporo-3-ul">
+                <li>
+                    <h3>白い恋人パーク</h3>
+                    <div class="shiroi-koibito">
+                        <p>札幌市西区にある白い恋人パークは、お菓子メーカー石屋製菓が運営する体験型の観光施設で、北海道を代表する銘菓
+                            「白い恋人」の製造工程を見学できるほか、実際にお菓子作りを体験することもできます。ヨーロッパ風の建物や庭園
+                            が広がる園内は写真映えするスポットとしても人気があり、訪れるだけでも非日常感を味わえます。実際に訪れた人
+                            からは「工場見学が楽しい」「自分で作る体験が思い出になる」といった声も多く、観光と体験の両方を楽しめるのが
+                            魅力です。
+                        </p>
+                        <img src=https://i.imgur.com/G7uxf2e.png>
+                    </div>
+                </li>
+            </ul>
+<!--!---------------👆札幌-----👇小樽-------------------------------------------------------------->       
+        <div class="location-otaru">
+            <h4 class="title-otaru" id="otaru">小樽</h4>
+            <img class="photo-otaru" src="https://i.imgur.com/emgyEDc.png">
+        </div>
+        <h4>北海道西部に位置する港町・小樽は、歴史的な建造物や運河が残る「レトロな街並み」と、日本海に面した「自然の景観」という二つの魅力を併せ持っている。
+        </h4>     
+
+        <ul class="ul-menu-otaru">
+            <li class="li-menu-otaru"><a class="a-menu" href=#sightseeing-otaru>観光</a></li>
+            <li class="li-menu-otaru"><a class="a-menu" href=#meal-otaru>食事</a></li>
+            <li class="li-menu-otaru"><a class="a-menu" href=#entertainment-otaru>娯楽</a></li>
+        </ul>
+        
+        <h2 class="sub-title" id="sightseeing-otaru">観光</h2>
+            <ul class="sightseeing-otaru-1-ul">
+                <li>
+                    <h3>小樽運河</h3>
+                    <div class="canal">
+                        <p>小樽市の中心部に位置する歴史的な運河で、かつては港と倉庫群を結ぶ物流の要として使われていた場所。
+                            現在は石造りの倉庫が保存され、当時の面影を残したレトロな景観が広がっているのが特徴。
+
+                            昼は落ち着いた街並みとして楽しめる一方、夜になるとガス灯が灯り、運河沿いが一気に幻想的な雰囲気に変わる。
+                            季節によって表情も変わり、冬は雪と灯りのコントラストが美しく、小樽を代表する景観スポットとして知られている。
+                        </p>
+                        <img src="https://i.imgur.com/fpuQhJb.png">
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="sightseeing-otaru-2-ul">
+                <li>
+                    <h3>堺町通り商店街</h3>
+                    <div class="retro">
+                        <img src="https://i.imgur.com/yMHruV7.png">
+                        <p>小樽観光の中心となる通りで、土産店や飲食店が立ち並ぶにぎやかなエリア。
+                           ガラス工芸やオルゴールなど、小樽らしいお店が集まっていて歩いているだけでも楽しめるのが特徴。
+
+                            スイーツや海鮮などの食べ歩きグルメも充実しており、気軽にいろいろな味を楽しめる。
+                            観光スポット同士の距離も近く、短時間でも効率よく回れるのも魅力のひとつ。
+
+                            歴史的な建物を活かした店舗も多く、写真映えする景観としても人気がある。
+                            小樽らしい雰囲気をまとめて体験できる定番スポットになっている。
+                        </p>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="sightseeing-otaru-3-ul">
+                <li>
+                    <h3>天狗山ロープウェイ</h3>
+                    <div class="ropeway">
+                        <p>小樽市街を見下ろす天狗山の山頂へアクセスできるロープウェイで、気軽に絶景を楽しめるスポット。
+                            標高の高い位置から街並みと日本海を一望できるロケーションが特徴。
+
+                            昼は港町らしい景色が広がり、開放感のある眺めを楽しめる。
+                            夜になると街の明かりが広がり、北海道でも有数の美しい夜景スポットとして知られている。
+
+                            山頂には展望台や散策できるエリアもあり、ゆっくり景色を楽しめるのも魅力。
+                            短時間でも満足度の高い観光ができる場所として人気がある。
+                        </p>
+                        <img src="https://i.imgur.com/K6QmT7K.png">
+                    </div>
+                </li>
+            </ul>
+
+           
+        <h2 class="sub-title" id="meal-otaru">食事</h2>
+            <ul class="meal-otaru-1-ul">
+                <li>
+                    <h3>小樽政寿司 本店</h3>
+                    <div class="sushi">
+                        <p>小樽を代表する寿司店のひとつで、新鮮な海の幸を使った本格的な寿司が楽しめるお店。
+                            観光地にありながらも味の評価が高く、地元客と観光客の両方に人気がある。
+
+                            北海道近海で獲れた魚介を中心に使っていて、ネタの鮮度と旨みをしっかり感じられるのが特徴。
+                            職人が一貫ずつ丁寧に握ることで、シンプルながら満足感のある味わいに仕上がっている。
+
+                            カウンター席では目の前で握る様子も見られて、食事の時間そのものも楽しめる。
+                            小樽らしい寿司をしっかり味わいたいときにおすすめの一軒。
+                        </p>
+                        <img src="https://i.imgur.com/3EFNDo9.png">
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="meal-otaru-2-ul">
+                <li>
+                    <h3>三角市場</h3>
+                    <div class="sannkaku">
+                        <img src="https://i.imgur.com/cwDjaMu.png">
+                        <p>小樽駅のすぐ近くにある市場で、新鮮な海産物や海鮮料理を気軽に楽しめるスポット。
+                            コンパクトな通路に店舗が並び、活気のある市場の雰囲気を間近で感じられるのが特徴。
+
+                            海鮮丼や焼き魚など、その場で食べられるメニューが充実しており、朝食や軽めの食事にもぴったり。
+                            注文してすぐに新鮮な魚介を味わえるため、観光客からの人気も高い。
+
+                            駅から徒歩ですぐ行ける立地の良さも魅力で、到着直後や帰る前にも立ち寄りやすい。
+                            小樽の海の幸を手軽に楽しめる定番スポットになっている。
+                        </p>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="meal-otaru-3-ul">
+                <li>
+                    <h3>ルタオ 本店</h3>
+                    <div class="rutao">
+                        <p>小樽を代表する洋菓子店で、看板商品のチーズケーキ「ドゥーブルフロマージュ」が有名なお店。
+                            観光地の中心にあり、小樽観光の定番スポットとして多くの人が訪れる。
+
+                            口どけのよいチーズケーキは、濃厚さと軽やかさのバランスが絶妙で、甘いものが苦手でも食べやすいのが特徴。
+                            素材の風味を活かした上品な味わいで、お土産としても人気が高い。
+
+                            店内にはカフェスペースもあり、できたてのスイーツをその場で楽しめるのも魅力。
+                            小樽らしいスイーツを味わいたいときにおすすめの一軒。
+                        </p>
+                        <img src="https://i.imgur.com/GFPN3t4.png">
+                    </div>
+                </li>
+            </ul>
+
+        <h2 class="sub-title" id="entertainment-otaru">娯楽</h2>
+            <ul class="entertainment-otaru-1-ul">
+                <li>
+                    <h3>小樽オルゴール堂</h3>
+                    <div class="music-box">
+                        <p>小樽の人気観光スポットのひとつで、レトロな雰囲気が魅力のオルゴール専門店。
+                            歴史ある建物と石造りの街並みに溶け込む外観も印象的で、訪れるだけでも小樽らしさを感じられる場所。
+
+                            店内には大小さまざまなオルゴールが並び、音色やデザインの違いを楽しみながら選べるのが特徴。
+                            ガラスや木製など素材も豊富で、自分用にもお土産にもぴったりの一品が見つかる。
+
+                            入口前にある蒸気時計は15分ごとに音を奏で、観光客の目を引く名物のひとつ。
+                            音と空間をゆっくり楽しみながら、小樽らしい思い出を作れるスポット。</p>
+                        <img src="https://i.imgur.com/HzrbagN.png">
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="entertainment-otaru-2-ul">
+                <li>
+                    <h3>北一硝子(きたいちがらす)</h3>
+                    <div class="glass">
+                        <img src="https://i.imgur.com/H63LznO.png">
+                        <p>小樽を代表するガラス工芸店のひとつで、美しいガラス製品とレトロな空間を楽しめる人気スポット。
+                            歴史ある石造り倉庫を活かした建物は街並みによくなじみ、落ち着いた雰囲気が魅力。
+
+                            店内にはグラスやランプなど色鮮やかなガラス製品が並び、お土産探しにもぴったり。
+                            石油ランプの灯りがともる「北一ホール」で、ゆったりとした時間も楽しめる。
+                            </p>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="entertainment-otaru-3-ul">
+                <li>
+                    <h3>小樽芸術村</h3>
+                    <div class="art">
+                        <p>小樽の歴史的建物を活用した美術館で、街並みとアートを同時に楽しめるスポット。
+
+                            館内ではステンドグラスや西洋美術などが展示されており、落ち着いた雰囲気の中でゆっくり鑑賞できる。
+                            建物自体にも見どころがあり、レトロで重厚感のある空間が魅力。
+
+                            小樽らしい歴史と芸術を気軽に味わいたいときにおすすめ。</p>
+                        <img src="https://i.imgur.com/ocHFFat.png">
+                    </div>
+                </li>
+            </ul>
+<!--?---------------👆小樽-----👇函館-------------------------------------------------------------->
+        <div class="location-hakodate">
+            <h4 class="title-hakodate" id="hakodate">函館</h4>
+            <img class="photo-hakodate" src="https://i.imgur.com/fBMJUkq.png">
+        </div>
+        <h4>幕末に日本初の国際貿易港として開港して以来、異国情緒あふれる街並み、函館山からの「世界三大夜景」、そして新鮮な海の幸などのグルメで全国的に知られる日本屈指の観光地である。
+        </h4>     
+
+        <ul class="ul-menu-hakodate">
+            <li class="li-menu-hakodate"><a class="a-menu" href=#sightseeing-hakodate>観光</a></li>
+            <li class="li-menu-hakodate"><a class="a-menu" href=#meal-hakodate>食事</a></li>
+            <li class="li-menu-hakodate"><a class="a-menu" href=#entertainment-hakodate>娯楽</a></li>
+        </ul>
+
+        <h2 class="sub-title" id="sightseeing-hakodate">観光</h2>
+            <ul class="sightseeing-hakodate-1-ul">
+                <li>
+                    <h3>函館山</h3>
+                    <div class="mountain">
+                        <p>函館の定番スポット。山頂から見える”くびれた街並み”の夜景が有名で、
+                            ロープウェイで気軽に行ける。夕方にから夜にかけてが特に綺麗。
+                        </p>
+                        <img src="https://i.imgur.com/D5euM58.png">
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="sightseeing-hakodate-2-ul">
+                <li>
+                    <h3>五稜郭</h3>
+                    <div class="goryokaku">
+                        <img src="https://i.imgur.com/NoSiboz.png">
+                        <p>江戸幕府が北方防備の目的で築造し、箱館戦争で旧幕府軍の拠点となった歴史を持つ。
+                        </p>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="sightseeing-hakodate-3-ul">
+                <li>
+                    <h3>金森赤レンガ倉庫</h3>
+                    <div class="brick">
+                        <p>北海道函館市のウォーターフロント（ベイエリア）にある、歴史的建造物を利用した
+                            人気の複合商業施設。明治時代に建てられた赤レンガの倉庫群は、現在では約50店舗の
+                            レストランやショップ、ビアホールなどが集まる観光スポットになっている。</p>
+                        <img src="https://i.imgur.com/OY3M9vx.png">
+                    </div>
+                </li>
+            </ul>
+
+        <h2 class="sub-title" id="meal-hakodate">食事</h2>
+            <ul class="meal-hakodate-1-ul">
+                <li>
+                    <h3>函館ラーメン:滋養軒</h3>
+                    <div class="ziyouken">
+                        <p>透き通ったスープが特徴の函館塩ラーメンの人気店。
+                            あっさりしながらも旨みがしっかりあり、昔ながらの函館ラーメンを味わえる。地元でも根強い人気があるお店
+                        </p>
+                        <img src=https://i.imgur.com/JQnKLAG.png>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="meal-hakodate-2-ul">
+                <li>
+                    <h3>海鮮:うに むらかみ 函館本店</h3>
+                    <div class="uni">
+                        <img src=https://i.imgur.com/cfMyaoy.png>
+                        <p>透き通ったスープが特徴の函館塩ラーメンの人気店。
+                            あっさりしながらも旨みがしっかりあり、昔ながらの函館ラーメンを味わえる。地元でも根強い人気があるお店
+                        </p>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="meal-hakodate-3-ul">
+                <li>
+                    <h3>ハンバーガー:ラッキーピエロ ベイエリア本店</h3>
+                    <div class="hamburger">
+                        <p>函館ベイエリアにある人気ハンバーガーチェーンの1号店で、地元でも観光客にも愛されるご当地グルメスポット。
+
+                            名物は、甘辛いタレの唐揚げとレタス、マヨネーズがたっぷり入った「チャイニーズチキンバーガー」で、ボリューム満点の一品が楽しめる。
+
+                            店内はサーカスをテーマにしたユニークな空間で、ブランコ席や木馬など遊び心のある内装も特徴。食事だけでなく雰囲気も含めて楽しめる人気店になっている。
+                        </p>
+                        <img src=https://i.imgur.com/xREZeXD.png>
+                    </div>
+                </li>
+            </ul>
+
+            <h2 class="sub-title" id="entertainment-hakodate">娯楽</h2>
+            <ul class="entertainment-hakodate-1-ul">
+                <li>
+                    <h3>湯の川温泉</h3>
+                    <div class="onnsen">
+                        <p>「函館の奥座敷」と呼ばれた湯の川温泉は、開湯が1653年と北海道の中でも歴史が古い温泉。
+                            松前藩主の病を癒したのが湯の川温泉の発祥とされ、箱館戦争時には、旧幕軍の榎本武揚もお湯に浸かったといわれていdu.
+                        </p>
+                        <img src=https://i.imgur.com/oaPvAb7.png>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="entertainment-hakodate-2-ul">
+                <li>
+                    <h3>函館朝市</h3>
+                    <div class="asaichi">
+                        <img src=https://i.imgur.com/gSBewZA.png>
+                        <p>新鮮な海産物を使った海鮮丼や、生け簀のイカを自分で釣ってその場で味わえる名物の「活いか釣り堀」など、早朝から
+                            北海道の味覚を満喫できる観光スポットとして親しまれています。
+                        </p>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="entertainment-hakodate-3-ul">
+                <li>
+                    <h3>八幡坂</h3>
+                    <div class="yawatazaka">
+                        <p>「八幡坂」は「函館山」と並ぶビュースポットで、坂の上から「函館港」や対岸の函館の市街地が一望できる。 その景色
+                            の美しさから、CMやドラマのロケ地に選ばれている。
+                        </p>
+                        <img src=https://i.imgur.com/uRFOW1e.png>
+                    </div>
+                </li>
+            </ul>
+<!--!---------------👆函館-----👇富良野-------------------------------------------------------------->
+        <div class="location-hurano">
+            <h4 class="title-hurano" id="hurano">富良野</h4>
+            <img class="photo-hurano" src="https://i.imgur.com/CByJOVg.png">
+        </div>
+        <h4>北海道の中央部に位置する富良野（ふらの）は、ラベンダー畑やドラマ『北の国から』の舞台として全国的に有名なエリア。
+        </h4> 
+
+        <ul class="ul-menu-hurano">
+            <li class="li-menu-hurano"><a class="a-menu" href=#sightseeing-hurano>観光</a></li>
+            <li class="li-menu-hurano"><a class="a-menu" href=#meal-hurano>食事</a></li>
+            <li class="li-menu-hurano"><a class="a-menu" href=#entertainment-hurano>娯楽</a></li>
+        </ul>
+
+        <h2 class="sub-title" id="sightseeing-hurano">観光</h2>
+            <ul class="sightseeing-hurano-1-ul">
+                <li>
+                    <h3>ファーム富田</h3>
+                    <div class="farm">
+                        <p>ラベンダーで有名な北海道中富良野町にある「ファーム富田」。広大なラベンダー畑から降り注ぐアロマの
+                            シャワーやラベンダーソフトクリームが人気。
+                        </p>
+                        <img src="https://i.imgur.com/p7SHDXz.png">
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="sightseeing-hurano-2-ul">
+                <li>
+                    <h3>青い池</h3>
+                    <div class="rake">
+                        <img src="https://i.imgur.com/TuPt87x.png">
+                        <p>「青い池（白金青い池）」は、北海道美瑛町にある神秘的なコバルトブルーの水面と立ち枯れた木々が
+                            織りなす絶景スポットです。十勝岳の火山泥流を防ぐための堰堤に水が溜まって偶然できた人造池</p>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="sightseeing-hurano-3-ul">
+                <li>
+                    <h3>ニングルテラス</h3>
+                    <div class="terrace">
+                        <p>新富良野プリンスホテルの敷地内にあって、白樺やカラマツの森の中に小さなログハウスが約15棟
+                            ほど点在してる。建物同士は木の遊歩道でつながれていて、森の中を歩きながら巡れるのが特徴。
+                            全体としてはまるで絵本の世界に迷い込んだみたいな、静かで幻想的な雰囲気の場所。</p>
+                        <img src="https://i.imgur.com/X0BIPoD.png">
+                    </div>
+                </li>
+            </ul>
+
+        <h2 class="sub-title" id="meal-hurano">食事</h2>
+            <ul class="meal-hurano-1-ul">
+                <li>
+                    <h3>富良野オムカレー:唯我独尊</h3>
+                    <div class="omu-curry">
+                        <p>唯我独尊は、富良野で人気のカレー屋で、ログハウス風の店内でスパイスの効いた欧風カレーが楽しめる。
+                        注文方法やルールが少しユニークで、観光客にも地元の人にも人気の“ちょっと特別なカレー店”。</p>
+                        <img src="https://i.imgur.com/Ve1yBL7.png">
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="meal-hurano-2-ul">
+                <li>
+                    <h3>富良野メロン</h3>
+                    <div class="melon">
+                        <img src="https://i.imgur.com/JRGnJxX.png">
+                        <p>北海道の富良野地方で栽培される高品質なメロンの総称です。昼夜の大きな寒暖差と肥沃な土壌で育つため、
+                            非常に糖度が高く（15度前後）、果汁がたっぷりで濃厚な甘みが特徴
+                        </p>
+                    </div>
+                </li>
+            </ul>
+            
+            <ul class="meal-hurano-3-ul">
+                <li>
+                    <h3>富良野ワインハウス</h3>
+                    <div class="wine">
+                        <p>「ふらのワインハウス」は富良野市街を一望できる丘の上にあり、ラベンダー畑や広大な田園風景、
+十勝連峰のパノラマを眺めながら洋食を楽しめる地産地消のレストランです。</p>
+                        <img src=https://i.imgur.com/ZNKxTla.png>
+                    </div>
+                </li>
+            </ul>
+                
+        <h2 class="sub-title" id="entertainment-hurano">娯楽</h2>
+            <ul class="entertainment-hurano-1-ul">
+                <li>
+                    <h3>富良野スキー場</h3>
+                    <div class="hurano-ski">
+                        <p>晴天率が高く、青空と雪原のコントラストが美しい。
+                           複数の北海道スキー場ランキングで２位を獲得している。
+                        </p>
+                        <img src="https://i.imgur.com/ZWMFvH1.png">
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="entertainment-hurano-2-ul">
+                <li>
+                    <h3>風のガーデン</h                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               3>
+                    <div class="garden">
+                        <img src="https://i.imgur.com/DDhxjqo.png">
+                        <p>北海道の豊かな自然に囲まれた、美しい花畑と
+                            緑あふれるガーデン。季節ごとに異なる花々が咲き、まるで
+                            絵本の中のような景色を楽しみながら、ゆっくりと癒しの時間
+                            を過ごせる。
+                            </p>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="entertainment-hurano-3-ul">
+                <li>
+                    <h3>深山峠アートパーク</h3>
+                    <div class="art-park">
+                        <p>
+                        目の錯覚を利用して平面なものが立体的に見えるトリックアート美術館。館内の作品は撮影したり触ることもOK！
+                        SNS映えするオモシロ写真をぜひ撮ってみてください。</p>
+                        <img src="https://i.imgur.com/jZChHx6.png">
+                    </div>
+                </li>
+            </ul>
+            
+
+
+
+
+<!--TODO------------------------👇レイアウト下書き------------------------------------------------------------------------------->        
+     
+<!--TODO------------------------👇レイアウト下書き------------------------------------------------------------------------------->        
+
+
+    
+        </main>
+    </body>
+</html>
